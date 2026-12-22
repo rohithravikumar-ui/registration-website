@@ -1,0 +1,65 @@
+
+
+body
+    {
+    
+    background: #70e4ec;
+    background-image: url(https://cdn-icons-png.flaticon.com/128/9796/9796333.png);
+        background-repeat: repeat;
+        background-size: 5px;
+    }
+
+.box{
+    background-image: url(https://cdn-icons-png.flaticon.com/128/18986/18986856.png);
+    background-repeat: repeat;
+    background-size: 3px;
+        background-color:white;
+        border-radius: 6px;
+        box-shadow: 1px 2px 3px 4px ;
+        text-align: center;
+        width:400px;
+        margin-left: 700px;
+        padding: 30px;
+    }
+        .r{
+        color:  rgb(20, 32, 139);
+        display:flex ;
+        text-align: center;
+        
+        
+        }
+
+        label{
+            size: 30px;
+            display: flex;
+            margin-top:20px;
+        }
+        input{
+           width: 100%;
+           border-radius: 6px;
+           padding: 5px;
+        }
+        select{
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 5px;
+        }
+        button{
+            width: 100%;
+            background-color: rgb(25, 24, 95);
+            color: white;
+            padding: 10px;
+        border-radius: 6px;
+        opacity: 0.80;
+        }
+
+        button:hover 
+                    {
+                    opacity: 1;
+                    }
+
+        .registration 
+                    {
+                    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                    color:rgb(9, 11, 151) ;
+                    }
